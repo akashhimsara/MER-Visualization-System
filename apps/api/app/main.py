@@ -7,6 +7,8 @@ app = FastAPI(title="Emotion-Adaptive Real-Time Music Visualization System")
 
 import os
 
+import utils.transport
+import utils.session
 cors_origins_env = os.getenv("CORS_ORIGINS")
 if cors_origins_env:
     allowed_origins = [orig.strip() for orig in cors_origins_env.split(",") if orig.strip()]
