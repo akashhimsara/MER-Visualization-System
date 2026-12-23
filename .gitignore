@@ -10,8 +10,6 @@ __pycache__/
 .pytest_cache/
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Data
@@ -31,6 +29,6 @@ model_artifacts/*
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 pyrightconfig.json
+config.bat
